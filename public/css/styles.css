@@ -1,0 +1,62 @@
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+}
+
+/* screen layout */
+.screen {
+  margin: 2% 10%;
+  padding: 1rem;
+}
+
+/* search button */
+.search-box {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  height: 52px;
+  padding: 0 15px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.search-box:focus-within {
+  border-color: #0078d4;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 0 12px;
+  font-size: 16px;
+  color: #333;
+}
+
+.search-box input::placeholder {
+  color: #888;
+}
+
+.search-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: #555;
+  cursor: pointer;
+  padding: 7px;
+}
+
+.search-btn:hover {
+  color: #0078d4;
+}

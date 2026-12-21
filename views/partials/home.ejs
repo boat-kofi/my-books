@@ -1,0 +1,45 @@
+<html>
+  <body>
+    <section>
+      <div class="container">
+       <div class="screen">
+         <!-- Introduction -->
+        <div class="intro py-3">
+          <h1>Boateng's Books</h1>
+          <p>
+            Explore a collection of <%= number %> books, each with a brief summary and rating
+            to help you discover your next great read. Sort books by <a href="/rating">rating</a>,
+            <a href="/newest">newest</a> to find exactly what you're looking for. Check the <a href="/about"> ABOUT</a> page.
+          </p>
+          <form action="/submit" method="POST" class="search-box">
+            <input
+              type="search"
+              name="book"
+              placeholder="<%= notFound ? 'Book not found' : 'Search a book' %>"
+              required
+            />
+            <button type="submit" class="search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </form>
+          <hr>
+        </div>
+        <!-- books section -->
+         <div class="column">
+            <% books.forEach((book) => { %>
+                <div class="book my-5">
+                      
+                    <img src="/cover/<%= book.isbn %>" alt="Book cover">
+
+                    <h2><%= book.title %></h2>
+
+                    <p><%= book.summary %></p>
+
+                    <p>Rating: <%= book.rating %>/10</p>
+                  
+                </div>
+            <% }) %>
+         </div>
+       </div>
+      </div>
+    </section>
+  </body>
+</html>
