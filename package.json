@@ -1,0 +1,28 @@
+{
+  "name": "my-books",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "my-books"
+  ],
+  "homepage": "https://github.com/boat-kofi/my-books#readme",
+  "bugs": {
+    "url": "https://github.com/boat-kofi/my-books/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boat-kofi/my-books.git"
+  },
+  "license": "ISC",
+  "author": "Boateng Okyere Kofi",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
